@@ -20,7 +20,7 @@ public class a_4_removeDuplicates {
     }
 
     public static void main(String[] args) {
-        int[] arr = { 2, 2, 2, 2,3,3,5 };
+        int[] arr = { 2, 2, 2, 2, 3, 3, 5 };
         removeDuplicates(arr);
     }
 }
