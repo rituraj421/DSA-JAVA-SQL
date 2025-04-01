@@ -102,7 +102,7 @@ public class Main {
             if (c.equalsIgnoreCase("n")) {
                 flag = false;
             }
-            List1.add(new SalesMan(id, name, salary, bonus, salesdone))
+            List1.add(new SalesMan(id, name, salary, bonus, salesdone));
             // List1.add(new Salesman(id, name, salary, bonus, salesdone));
         }
 
@@ -112,8 +112,8 @@ public class Main {
             arr[i] = sc.nextInt();
         }
         for (int i = 0; i < n; i++) {
-            Bonus.simulate(List1, List1.get(i).getsid(), arr[i]);
-            Bonus.display(List1.get(i));
+            // Bonus.simulate(List1, List1.get(i).getsId(), arr[i]);
+            // Bonus.display(List1.get(i));
         }
     }
 }
