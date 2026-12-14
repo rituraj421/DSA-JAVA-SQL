@@ -5,9 +5,11 @@ public class int_To_Digit {
 
         // num to its digits
         int n = 1234;
-        while (n != 0) {
-            System.out.println(n % 10);
-            n = n / 10;
+        int count = 0;
+        while( n != 0){
+            int digit = n % 10;
+            count++;
+            n = n/10;
         }
     }
 }
